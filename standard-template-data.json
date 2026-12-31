@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.2.0",
-    "generatedAt": "2026-12-31T09:21:10.937759282Z",
+    "version": "1.3.0",
+    "generatedAt": "2026-12-31T09:24:46.530742692Z",
     "templateType": "trip_i",
     "propertyId": "0e5c08ba-7103-48ae-aec7-6f1c766104f4",
     "homepageId": "01a1bfd3-8776-7c57-a8c8-7d8c25d81d34"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 입실 시 사전 문의\n※ 체크아웃시간 초과 시 자동으로 레이트체크아웃 비용 20,000원(1시간기준)자동 발생됩니다.",
-    "usageGuide": "[공지사항]\n- 체크인 장소는 공용라운지\n- 한 일행의 다객실 예약 시 객실 간 이동 금지\n- 예약되지 않은 인원 방문 및 숙박 불가, 미예약자 숙박 시 1인 40,000원 추가 요금\n- 객실 내 시설물 오염분실훼손 시 구입가 기준 변상\n- 객실 내 개인 프라이팬,자이글,부탄가스렌지 사용 불가\n- 객실 내 고기,생선,대게 등 냄새 강한 음식 조리 금지, 적발 시 퇴실 및 청소비 100,000원 부과\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 입실 시 사전 문의\n※ 체크아웃시간 초과 시 자동으로 레이트체크아웃 비용 20,000원(1시간기준)자동 발생됩니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 12개월 이상~8세 미만\n- 유아: 12개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n- 유아(12개월 미만):  무료/ 인원 포함\n※ 침구 추가(추가인원 외 추가시) : 10,000원\n\n[공용바베큐]\n- 이용 객실: 전객실\n- 바베큐 형태: 숯불\n- 제공 구성: 야자숯, 그릴, 부탄, 장갑, 가위, 집게 제공\n- 이용 요금: 2인 기준 30,000원 추가 1인 5,000원 (1박기준/현장결제)\n- 이용 시간: 18:00 ~ 23:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 불은 직접 피우셔야 하는 점 이용에 참고\n※ 신청 시간: 입실시\n※ 개인 가스 버너 절대 사용 금지\n\n[개별바베큐]\n- 이용 객실: 전객실\n- 바베큐 형태: 전기그릴(101호 한정 가능) or 자이글\n- 이용 요금: 2인 기준 30,000원 추가 1인 5,000원 (1박기준/현장결제)\n- 이용 시간: 18:00 ~ 23:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 신청 시간: 입실시\n※ 개인 가스 버너 절대 사용 금지\n\n[스파]\n- 이용 시간: 15:00 ~ 22:00\n- 입욕제 사용: 불가\n\n[부대시설]\n[공용라운지]\n- 운영 시간: 07:00 ~ 22:00\n\n[루프탑]\n\n[운동시설]\n- 당구장\n- 탁구장\n- 농구대\n- 골프 퍼팅 연습매트\n\n[편의 및 주변 시설]\n- 화재감지기 보유\n- 일산화탄소감지기 보유\n- 엘레베이터보유\n- 와이파이 보유\n- 넷플릭스 이용 가능\n※ 개인 계정 필요\n- 원두커피 무료제공\n- 게임 오락기\n\n[주차장]\n- 주차장 보유\n- 주차 대수: 객실 당 가능 대수 무제한\n※ 주차시 펜션 앞 전면주차",
+    "usageGuide": "- 체크인 장소는 공용라운지\n- 한 일행의 다객실 예약 시 객실 간 이동 금지\n- 예약되지 않은 인원 방문 및 숙박 불가, 미예약자 숙박 시 1인 40,000원 추가 요금\n- 객실 내 시설물 오염분실훼손 시 구입가 기준 변상\n- 객실 내 개인 프라이팬,자이글,부탄가스렌지 사용 불가\n- 객실 내 고기,생선,대게 등 냄새 강한 음식 조리 금지, 적발 시 퇴실 및 청소비 100,000원 부과\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 입실 시 사전 문의\n※ 체크아웃시간 초과 시 자동으로 레이트체크아웃 비용 20,000원(1시간기준)자동 발생됩니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 12개월 이상~8세 미만\n- 유아: 12개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 무료\n(1박기준/현장결제)\n- 유아(12개월 미만):  무료/ 인원 포함\n※ 침구 추가(추가인원 외 추가시) : 10,000원\n\n[공용바베큐]\n- 이용 객실: 전객실\n- 바베큐 형태: 숯불\n- 제공 구성: 야자숯, 그릴, 부탄, 장갑, 가위, 집게 제공\n- 이용 요금: 2인 기준 30,000원 추가 1인 5,000원 (1박기준/현장결제)\n- 이용 시간: 18:00 ~ 23:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 불은 직접 피우셔야 하는 점 이용에 참고\n※ 신청 시간: 입실시\n※ 개인 가스 버너 절대 사용 금지\n\n[개별바베큐]\n- 이용 객실: 전객실\n- 바베큐 형태: 전기그릴(101호 한정 가능) or 자이글\n- 이용 요금: 2인 기준 30,000원 추가 1인 5,000원 (1박기준/현장결제)\n- 이용 시간: 18:00 ~ 23:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 신청 시간: 입실시\n※ 개인 가스 버너 절대 사용 금지\n\n[스파]\n- 이용 시간: 15:00 ~ 22:00\n- 입욕제 사용: 불가\n\n[부대시설]\n[공용라운지]\n- 운영 시간: 07:00 ~ 22:00\n\n[루프탑]\n\n[운동시설]\n- 당구장\n- 탁구장\n- 농구대\n- 골프 퍼팅 연습매트\n\n[편의 및 주변 시설]\n- 화재감지기 보유\n- 일산화탄소감지기 보유\n- 엘레베이터보유\n- 와이파이 보유\n- 넷플릭스 이용 가능\n※ 개인 계정 필요\n- 원두커피 무료제공\n- 게임 오락기\n\n[주차장]\n- 주차장 보유\n- 주차 대수: 객실 당 가능 대수 무제한\n※ 주차시 펜션 앞 전면주차",
     "reservationGuide": "- 체크인 장소는 공용라운지\n- 한 일행의 다객실 예약 시 객실 간 이동 금지\n- 예약되지 않은 인원 방문 및 숙박 불가, 미예약자 숙박 시 1인 40,000원 추가 요금\n- 객실 내 시설물 오염분실훼손 시 구입가 기준 변상\n- 객실 내 개인 프라이팬,자이글,부탄가스렌지 사용 불가\n- 객실 내 고기,생선,대게 등 냄새 강한 음식 조리 금지, 적발 시 퇴실 및 청소비 100,000원 부과",
     "province": "도/시",
     "city": "시/군/구",
@@ -143,24 +143,24 @@
         "displayOrder": 1,
         "images": [
           {
-            "id": "01a1bfef-87f7-7818-a00b-356055e2fe15",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/04dff55d-2a4a-4d88-809b-36db1bbc4ad2/main/1794221507243-g3backiw3u.jpg",
+            "id": "01a2cb69-c053-7ac4-8052-9ac8cf061c1b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/04dff55d-2a4a-4d88-809b-36db1bbc4ad2/main/1798709034660-365z1miq94.jpg",
             "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a1bfef-8465-7292-80df-b1ff0323826f",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/04dff55d-2a4a-4d88-809b-36db1bbc4ad2/main/1794221507265-f7uau30ph6.jpg",
+            "id": "01a2cb69-c244-793f-9343-4d608fc932eb",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/04dff55d-2a4a-4d88-809b-36db1bbc4ad2/main/1798709034664-rnqjl8fkv7.jpg",
             "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a1bfef-8550-7e7d-b2d7-f2c66f2f8112",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/04dff55d-2a4a-4d88-809b-36db1bbc4ad2/main/1794221507269-adnou5bqhd.jpg",
+            "id": "01a2cb69-c097-715e-b1d9-a4a931199f2c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/04dff55d-2a4a-4d88-809b-36db1bbc4ad2/main/1798709034635-2akqzyhabf.jpg",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
@@ -497,7 +497,7 @@
           {
             "id": "bfa0f92a-dcbf-4bde-9444-b73eb101ae74",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/15/tnzgfLNiXOBl.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -507,7 +507,7 @@
           {
             "id": "86b9388c-b033-4882-a117-7c6bc906b3d3",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/15/lE9tVsgq15Ge.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -515,7 +515,7 @@
           {
             "id": "01a2cb63-efe8-7381-8778-ea44d1c69fb4",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/31/bKTj35CX87mD.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -523,7 +523,7 @@
           {
             "id": "2ea1f742-3391-4b79-840a-088ceaa3e959",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/15/iLnHMTSdwFB0.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -531,7 +531,7 @@
           {
             "id": "d47c5d6d-ff52-4913-bfe2-8784b4bc9c7a",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/15/or6NLgZBpAEO.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -539,7 +539,7 @@
           {
             "id": "fe8f9075-659d-4acd-b439-2b0d07200119",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/15/kgWVEyFmUnlQ.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -547,7 +547,7 @@
           {
             "id": "62ae3262-c1cf-4051-9ddb-c966184aeb19",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/15/2k0JWtOGBUyr.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -555,7 +555,7 @@
           {
             "id": "780f5b79-b885-45e9-a4ec-f2bc52f7f0a5",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/15/gwp0iPauDB1o.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -563,7 +563,7 @@
           {
             "id": "7f7f6159-027f-4159-afd7-3881d811bed2",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/15/zOxXv0q9SHjU.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
